@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<script>
+let size = parseInt(prompt("Enter the size of an array: "));
+
+let arr = [];
+
+for(let i = 0; i< size; i++){
+  arr[i] = parseInt(prompt("Enter element of array: "));
+  }
+  
+document.write("Original array is: " + arr + "<br><br>");
+
+let addE = parseInt(prompt("Enter element which you want to add: " + "<br><br>"));
+
+arr.push(addE);
+document.write("After inserting the element: "+addE+ "array is: "+ arr + "<br><br>");
+
+arr.pop();
+document.write("Array after removing the last element: " + arr + "<br><br>");
+
+let addE1 = parseInt(prompt("Enter element which you want to add at first position: "));
+arr.unshift(addE1);
+document.write("After inserting the element: "+addE1+ "array is: "+ arr + "<br><br>");
+
+arr.shift();
+document.write("Array after removing the first element: " + arr);
+</script>
+</body>
+</html>
+
+
+
+  
+  
+  

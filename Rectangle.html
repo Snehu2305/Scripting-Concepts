@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head>
+
+<title>Class and Object</title>
+
+</head>
+
+<body>
+<h2>Rectangle</h2>
+
+<script>
+
+class Rectangle{
+  
+  constructor(length, width){
+   this.length = length;
+   this.width = width;
+   }
+   
+   display(){
+   document.write("The length is: "+this.length + "<br>");
+   document.write("The width is: "+this.width+"<br>");
+   }
+   
+   area(){
+   let a = length * width;
+   document.write("The area of rectangle is: "+a +"<br>");
+   }
+  
+  }
+  
+  let length = parseFloat(prompt("Enter length of Rectangle: "));
+  let width = parseFloat(prompt("Enter width of Rectangle: "));
+  
+  let r = new Rectangle(length, width);
+  r.display();
+  r.area();
+	  
+	
+</script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bank</title>
+</head>
+
+<body>
+<h2>Bank</h2>
+
+<script>
+class BankAccount {
+
+  constructor(accHolder, accNo, balance) {
+    this.accHolder = accHolder;
+    this.accNo = accNo;
+    this.balance = balance;
+  }
+  
+  display(){
+   document.write("Account Holder name: "+this.accHolder + "<br>");
+   document.write("Account Number: "+this.accNo+ "<br>");
+   document.write("Current balance: "+this.balance + "<br>");
+   }
+
+  deposit() {
+    let amount = parseInt(prompt("Enter amount to deposit:"));
+    this.balance += amount;
+    document.write("Total balance after deposit: " + this.balance + "<br>");
+  }
+
+  withdraw() {
+    let amount = parseInt(prompt("Enter amount to withdraw:"));
+	
+	if(amount > this.balance){
+	 document.write("balance is not available");
+	 }else{
+    this.balance -= amount;
+    document.write("Total balance after withdrawal: " + this.balance+"<br>");
+	}
+  }
+}
+
+
+let name = prompt("Enter your name: ");
+let accNo = parseInt(prompt("Enter your account number: "));
+let balance = parseInt(prompt("Enter your current balance: "));
+
+let b1 = new BankAccount(name, accNo, balance);
+
+b1.display();
+
+
+ let choice = parseInt(prompt("1.deposit\n2.withdraw\n Enter your choice."));
+ 
+ switch(choice){
+ case 1:
+	b1.deposit();
+	break;
+ case 2:
+	b1.withdraw();
+	break;
+}
+
+</script>
+
+</body>
+</html>

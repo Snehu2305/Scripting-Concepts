@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head>
+
+<title>class and object</title>
+
+</head>
+
+<body>
+<h2>Student Details</h2>
+
+<script>
+
+class Student{
+	constructor(name, roll, div, cgpa){
+	 this.name = name;
+	 this.roll = roll;
+	 this.div = div;
+	 this.cgpa = cgpa;
+	 }
+	 
+	 display(){
+	 document.write("The name of the student is: " + this.name+"<br>");
+	 document.write("The roll number of the Student is: "+this.roll+"<br>");
+	 document.write("The division of the student is: "+this.div+"<br>");
+	 document.write("The CGPA of the student is: "+this.cgpa+"<br>");
+	 } 
+ }
+ 
+ let n = prompt("Enter your name: ");
+ let r = parseInt(prompt("Enter your roll number: "));
+ let d = prompt("Enter your division: ");
+ let cgpa = parseFloat(prompt("Enter your CGPA: "));
+ 
+ let s = new Student(n, r, d, cgpa);
+ 
+ s.display();
+	 
+	  
+	
+</script>
+</body>
+
+</html>

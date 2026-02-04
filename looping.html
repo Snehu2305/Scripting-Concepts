@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html><head>
+
+<title>Looping Statements</title>
+
+</head>
+
+<body>
+<h2>Loops</h2>
+
+<script>
+for(let i = 0; i < 100; i++){
+  if(i % 2 == 0){
+   console.log(i);
+   }
+   }
+ 
+ 
+ let j = 0;
+ while(j < 9){
+  console.log(j);
+  j++;
+  }
+
+
+let i = 123;
+let newNo = 0;
+
+do{
+ let n = i % 10;
+ newNo = newNo * 10 + n;
+ i /= 10;
+}while(i <= 1);
+</script>
+</body>
+
+</html>

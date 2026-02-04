@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html><head>
+
+<title>Function</title>
+
+</head>
+
+<body>
+<h2>Min Max Median</h2>
+
+<script>
+
+function M(num1, num2, num3){
+	let sum = num1+num2+num3;
+	
+    let max = num1;
+	
+	if(num2 > num1){
+	 max = num2;
+	}
+	else{
+	 max = num3;
+	}
+	
+	let min = num2;
+	
+	if(num1 < num2){
+	 min = num1;
+	}
+	else {
+	 min = num3;
+	}
+	
+	let median = sum - (min + max);
+	
+	console.log("Minimum is: "+ min + "\n" + "Maximum is: "+ max + "\n" + "median is: "+median);
+	
+	}
+	
+	let num1 = parseInt(prompt("Enter num1: "));
+	let num2 = parseInt(prompt("Enter num2: "));
+	let num3 = parseInt(prompt("Enter num3: "));
+	
+	M(num1, num2, num3);
+	
+</script>
+</body>
+
+</html>
