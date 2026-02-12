@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Mouse Event</title>
+ </head>
+ 
+  <body >
+     <p>Select course</p>
+	<select onchange = "ShowValue(this.value)">
+	<option>Select</option>
+	<option>Java</option>
+	<option>Python</option>
+	<option>C++</option>
+	<option>c</option>
+	<option>JavaScript</option>
+	</select>
+	
+	
+	<script>
+	  function ShowValue(val){
+	    alert("Selected course: "+val);
+		}
+	</script>
+   
+   </body>
+   
+   
+   </html>

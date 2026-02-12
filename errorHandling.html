@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Error Handling</title>
+ </head>
+ 
+ <body>
+ <h1>Division</h1>
+     <script>
+	   let num = parseInt(prompt("Enter number: "));
+	    let num1 = parseInt(prompt("Enter number: "));
+		let ans = 0;
+		
+		try{
+		 if(num1 == 0){
+		  throw "can't divide by 0";
+		  document.write("<br>")
+		  }
+		  ans = num / num1;
+		  document.write(ans);
+		  }
+		  catch(err){
+		  document.write(err.message);
+		  }
+		  finally{
+		  document.write("Program executed!");
+		  }
+		  </script>
+ </body>
+ </html>
